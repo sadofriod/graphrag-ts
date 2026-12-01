@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.34 — 2026-12-01
+
+- **fix(mcp)**: send stdio-mode logs to stderr (#34)
+
 ## 0.1.33 — 2026-11-18
 
 - **docs**: link the write-up series and the case study from Documentation (#33)
