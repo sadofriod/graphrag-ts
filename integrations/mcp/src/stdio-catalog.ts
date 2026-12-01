@@ -1,3 +1,4 @@
+import './stdio-env.ts';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { loadConfig } from './config.ts';
 import { createJudge } from './integrity/judge.ts';

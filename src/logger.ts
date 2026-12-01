@@ -17,6 +17,13 @@ const buildLoggerConfig = () => ({
   redact: ['password', 'token', 'authorization'],
 });
 
-export const createLogger = (): PinoLogger => pino(buildLoggerConfig());
+export const resolveLogDestination = (env: NodeJS.ProcessEnv = process.env): 1 | 2 => (
+  env.MCP_TRANSPORT === 'stdio' ? 2 : 1
+);
+
+export const createLogger = (): PinoLogger => pino(
+  buildLoggerConfig(),
+  pino.destination(resolveLogDestination()),
+);
 
 export const logger = createLogger();
