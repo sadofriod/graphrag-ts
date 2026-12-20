@@ -1,5 +1,7 @@
 # GraphRAG MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sadofriod-graphrag-ts-a95df6d4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sadofriod-graphrag-ts-a95df6d4)
+
 A local GraphRAG MCP service for Markdown corpora. Index jobs are stored in a PostgreSQL queue and processed by a single worker. Each build creates a complete snapshot in a separate namespace; the service publishes it only after a successful build. Queries always use the latest successfully published snapshot.
 
 ## Quick Start
