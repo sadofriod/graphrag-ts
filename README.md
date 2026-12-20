@@ -3,6 +3,8 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/sadofriod/graphrag-ts)
 [![graphrag-ts MCP server](https://glama.ai/mcp/servers/sadofriod/graphrag-ts/badges/score.svg)](https://glama.ai/mcp/servers/sadofriod/graphrag-ts)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sadofriod-graphrag-ts-a95df6d4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sadofriod-graphrag-ts-a95df6d4)
+
 > **Attribution is stored at write time, not asserted at read time.**
 
 `graphrag-ts` is a GraphRAG engine in TypeScript. It builds the knowledge graph in PostgreSQL,
